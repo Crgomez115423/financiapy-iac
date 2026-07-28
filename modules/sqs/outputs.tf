@@ -1,13 +1,7 @@
 output "queue_url" {
-
-  value =
-    aws_sqs_queue.credit_queue.url
-
+  value = aws_sqs_queue.credit_queue.url
 }
 
 output "queue_arn" {
-
-  value =
-    aws_sqs_queue.credit_queue.arn
-
+  value = aws_sqs_queue.credit_queue.arn
 }
